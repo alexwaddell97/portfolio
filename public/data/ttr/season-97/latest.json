@@ -1,7 +1,7 @@
 {
-  "capturedAt": "2026-11-23T08:15:22.585Z",
+  "capturedAt": "2026-11-30T08:16:05.774Z",
   "season": 97,
-  "date": "2026-11-23",
+  "date": "2026-11-30",
   "leagues": {
     "novos-mon-cup": {
       "standings": [
@@ -114,7 +114,218 @@
       "teamProfiles": {
         "11221": {
           "teamId": 11221,
-          "error": "This operation was aborted"
+          "name": "Try, Mash and Gravy",
+          "currentPosition": 5,
+          "currentRecord": {
+            "w": 2,
+            "l": 5,
+            "d": 0
+          },
+          "seasonMatches": [
+            {
+              "date": "Mon 22 Jun 2026",
+              "time": "18:40",
+              "court": "Pitch A",
+              "opposition": "Ruck me Harder",
+              "scoreFor": 8,
+              "scoreAgainst": 14,
+              "result": "L",
+              "label": null
+            },
+            {
+              "date": "Mon 29 Jun 2026",
+              "time": "20:10",
+              "court": "Pitch B",
+              "opposition": "The Try-ghty Ducks",
+              "scoreFor": 12,
+              "scoreAgainst": 9,
+              "result": "W",
+              "label": null
+            },
+            {
+              "date": "Mon 06 Jul 2026",
+              "time": "19:25",
+              "court": "Pitch C",
+              "opposition": "Try-ranosaurus Rex!",
+              "scoreFor": 5,
+              "scoreAgainst": 7,
+              "result": "L",
+              "label": null
+            },
+            {
+              "date": "Mon 13 Jul 2026",
+              "time": "18:40",
+              "court": "Pitch B",
+              "opposition": "Montag",
+              "scoreFor": 8,
+              "scoreAgainst": 18,
+              "result": "L",
+              "label": null
+            },
+            {
+              "date": "Mon 20 Jul 2026",
+              "time": "18:40",
+              "court": "Pitch C",
+              "opposition": "ShadeStation",
+              "scoreFor": 9,
+              "scoreAgainst": 10,
+              "result": "L",
+              "label": null
+            },
+            {
+              "date": "Mon 27 Jul 2026",
+              "time": "19:25",
+              "court": "Pitch A",
+              "opposition": "Wu~Tag Clan",
+              "scoreFor": 17,
+              "scoreAgainst": 18,
+              "result": "L",
+              "label": null
+            },
+            {
+              "date": "Mon 03 Aug 2026",
+              "time": "19:25",
+              "court": "Pitch C",
+              "opposition": "Arnies",
+              "scoreFor": 24,
+              "scoreAgainst": 3,
+              "result": "W",
+              "label": null
+            },
+            {
+              "date": "Mon 10 Aug 2026",
+              "time": "18:30",
+              "court": "Pitch B",
+              "opposition": "Arnies",
+              "scoreFor": 15,
+              "scoreAgainst": 8,
+              "result": "W",
+              "label": "Plate Semi-final 2"
+            },
+            {
+              "date": "Mon 17 Aug 2026",
+              "time": "18:25",
+              "court": "Pitch B",
+              "opposition": "The Try-ghty Ducks",
+              "scoreFor": 10,
+              "scoreAgainst": 11,
+              "result": "L",
+              "label": "Plate Final"
+            }
+          ],
+          "stats": {
+            "last3": {
+              "avgScored": 7.67,
+              "avgConceded": 7,
+              "avgPoints": 1.33,
+              "biggestWin": "14 - 4",
+              "biggestLoss": "2 - 11"
+            },
+            "season": {
+              "avgScored": 12,
+              "avgConceded": 10.89,
+              "avgPoints": 0.67,
+              "biggestWin": "24 - 3",
+              "biggestLoss": "8 - 18"
+            },
+            "allTime": {
+              "avgScored": 9.74,
+              "avgConceded": 8.84,
+              "avgPoints": 1.07,
+              "biggestWin": "29 - 6",
+              "biggestLoss": "7 - 25"
+            }
+          },
+          "previousSeasons": [
+            {
+              "label": "Newcastle - The Parks (Monday - Winter 2026/2027) - Winter 2026/27 - The Parks - Cup",
+              "leagueId": 1770,
+              "seasonId": 101,
+              "divisionId": 8865
+            },
+            {
+              "label": "Newcastle - The Parks (Monday - Autumn 2026) - Autumn 2026 - The Parks - Cup",
+              "leagueId": 1971,
+              "seasonId": 100,
+              "divisionId": 8731
+            },
+            {
+              "label": "Newcastle - Novocastrians RFC (Monday - Summer 2026) - Early Summer 2026 - Novos Monday Cup Division",
+              "leagueId": 2159,
+              "seasonId": 96,
+              "divisionId": 8327
+            },
+            {
+              "label": "Newcastle - The Parks (Spring 2026) - Spring 2026 - The Parks Cup",
+              "leagueId": 2074,
+              "seasonId": 95,
+              "divisionId": 8151
+            },
+            {
+              "label": "Newcastle - The Parks (Winter 2025) - Winter 2025/26 - The Parks Cup",
+              "leagueId": 2027,
+              "seasonId": 94,
+              "divisionId": 7996
+            },
+            {
+              "label": "Newcastle - The Parks (Monday - Autumn 2026) - Autumn 2025 - The Parks Cup",
+              "leagueId": 1971,
+              "seasonId": 93,
+              "divisionId": 7908
+            },
+            {
+              "label": "Newcastle - Paddy Freeman's Park (Summer 2025) - Summer 2025 - Paddy Freeman's Plate",
+              "leagueId": 1927,
+              "seasonId": 92,
+              "divisionId": 7670
+            },
+            {
+              "label": "Newcastle - Paddy Freeman's Park (Early Summer 2025) - Early Summer 2025 - Paddy Freeman's Cup",
+              "leagueId": 1871,
+              "seasonId": 91,
+              "divisionId": 7518
+            },
+            {
+              "label": "Newcastle - The Parks (Monday - Winter 2026/2027) - Spring 2025 - Cup",
+              "leagueId": 1770,
+              "seasonId": 90,
+              "divisionId": 7227
+            },
+            {
+              "label": "Newcastle - The Parks (Winter 2024) - Winter 2024/25 - Plate",
+              "leagueId": 1725,
+              "seasonId": 89,
+              "divisionId": 7122
+            },
+            {
+              "label": "Newcastle - The Parks (Autumn 2024) - Autumn 2024 - The Parks Plate",
+              "leagueId": 1688,
+              "seasonId": 88,
+              "divisionId": 6968
+            }
+          ],
+          "pomAwards": [
+            {
+              "player": "Sophie Hughes",
+              "team": "Try, Mash and Gravy",
+              "awards": 1
+            },
+            {
+              "player": "Keir Lynn",
+              "team": "Try, Mash and Gravy",
+              "awards": 1
+            },
+            {
+              "player": "Ajay Kotecha",
+              "team": "Try, Mash and Gravy",
+              "awards": 1
+            },
+            {
+              "player": "Harriet Wood",
+              "team": "Try, Mash and Gravy",
+              "awards": 1
+            }
+          ]
         },
         "11373": {
           "teamId": 11373,
@@ -1960,7 +2171,188 @@
         },
         "12636": {
           "teamId": 12636,
-          "error": "This operation was aborted"
+          "name": "Sausage Roll-Ball",
+          "currentPosition": 9,
+          "currentRecord": {
+            "w": 2,
+            "l": 7,
+            "d": 0
+          },
+          "seasonMatches": [
+            {
+              "date": "Mon 22 Jun 2026",
+              "time": "20:10",
+              "court": "Pitch A",
+              "opposition": "Novos Monday TTR Friendly",
+              "scoreFor": 10,
+              "scoreAgainst": 0,
+              "result": "W",
+              "label": null
+            },
+            {
+              "date": "Mon 29 Jun 2026",
+              "time": "18:40",
+              "court": "Pitch B",
+              "opposition": "Gagging 4 a Tagging",
+              "scoreFor": 5,
+              "scoreAgainst": 12,
+              "result": "L",
+              "label": null
+            },
+            {
+              "date": "Mon 06 Jul 2026",
+              "time": "20:10",
+              "court": "Pitch C",
+              "opposition": "Unexpected Item in the Tagging Area! 🛒",
+              "scoreFor": 10,
+              "scoreAgainst": 23,
+              "result": "L",
+              "label": null
+            },
+            {
+              "date": "Mon 13 Jul 2026",
+              "time": "18:40",
+              "court": "Pitch A",
+              "opposition": "All the Tags and Lasses",
+              "scoreFor": 8,
+              "scoreAgainst": 10,
+              "result": "L",
+              "label": null
+            },
+            {
+              "date": "Mon 20 Jul 2026",
+              "time": "20:10",
+              "court": "Pitch C",
+              "opposition": "Kicking and Screaming",
+              "scoreFor": 2,
+              "scoreAgainst": 8,
+              "result": "L",
+              "label": null
+            },
+            {
+              "date": "Mon 20 Jul 2026",
+              "time": "20:35",
+              "court": "Pitch A",
+              "opposition": "Geordie Score",
+              "scoreFor": 1,
+              "scoreAgainst": 10,
+              "result": "L",
+              "label": null
+            },
+            {
+              "date": "Mon 27 Jul 2026",
+              "time": "19:25",
+              "court": "Pitch B",
+              "opposition": "Geordie Rock",
+              "scoreFor": 5,
+              "scoreAgainst": 12,
+              "result": "L",
+              "label": null
+            },
+            {
+              "date": "Mon 03 Aug 2026",
+              "time": "19:25",
+              "court": "Pitch A",
+              "opposition": "Taggington Bear 🐻",
+              "scoreFor": 12,
+              "scoreAgainst": 6,
+              "result": "W",
+              "label": null
+            },
+            {
+              "date": "Mon 10 Aug 2026",
+              "time": "18:30",
+              "court": "Pitch A",
+              "opposition": "Tagius Maximus",
+              "scoreFor": 8,
+              "scoreAgainst": 17,
+              "result": "L",
+              "label": null
+            },
+            {
+              "date": "Mon 17 Aug 2026",
+              "time": "18:25",
+              "court": "Pitch C",
+              "opposition": "Novos Monday TTR Friendly",
+              "scoreFor": 10,
+              "scoreAgainst": 0,
+              "result": "W",
+              "label": null
+            }
+          ],
+          "stats": {
+            "last3": {
+              "avgScored": 9.33,
+              "avgConceded": 10.67,
+              "avgPoints": 1,
+              "biggestWin": "12 - 11",
+              "biggestLoss": "7 - 12"
+            },
+            "season": {
+              "avgScored": 7.1,
+              "avgConceded": 9.8,
+              "avgPoints": 0.6,
+              "biggestWin": "10 - 0",
+              "biggestLoss": "10 - 23"
+            },
+            "allTime": {
+              "avgScored": 7.4,
+              "avgConceded": 9.74,
+              "avgPoints": 0.83,
+              "biggestWin": "15 - 3",
+              "biggestLoss": "2 - 19"
+            }
+          },
+          "previousSeasons": [
+            {
+              "label": "Newcastle - The Parks (Monday - Winter 2026/2027) - Winter 2026/27 - The Parks - Plate",
+              "leagueId": 1770,
+              "seasonId": 101,
+              "divisionId": 8866
+            },
+            {
+              "label": "Newcastle - The Parks (Monday - Autumn 2026) - Autumn 2026 - The Parks - Plate",
+              "leagueId": 1971,
+              "seasonId": 100,
+              "divisionId": 8732
+            },
+            {
+              "label": "Newcastle - Novocastrians RFC (Monday - Summer 2026) - Early Summer 2026 - Novos Monday Cup Division",
+              "leagueId": 2159,
+              "seasonId": 96,
+              "divisionId": 8327
+            },
+            {
+              "label": "Newcastle - The Parks (Spring 2026) - Spring 2026 - The Parks Plate",
+              "leagueId": 2074,
+              "seasonId": 95,
+              "divisionId": 8152
+            },
+            {
+              "label": "Newcastle - The Parks (Winter 2025) - Winter 2025/26 - The Parks Plate",
+              "leagueId": 2027,
+              "seasonId": 94,
+              "divisionId": 7997
+            },
+            {
+              "label": "Newcastle - The Parks (Monday - Autumn 2026) - Autumn 2025 - The Parks Plate",
+              "leagueId": 1971,
+              "seasonId": 93,
+              "divisionId": 7909
+            }
+          ],
+          "pomAwards": [
+            {
+              "player": "Sarah Connolly",
+              "team": "Sausage Roll-Ball",
+              "awards": 2
+            },
+            {
+              "player": "Olivia Atkinson",
+              "team": "Sausage Roll-Ball",
+              "awards": 1
+            }
+          ]
         },
         "12638": {
           "teamId": 12638,
@@ -2538,7 +2930,175 @@
         },
         "13378": {
           "teamId": 13378,
-          "error": "This operation was aborted"
+          "name": "Geordie Rock",
+          "currentPosition": 2,
+          "currentRecord": {
+            "w": 7,
+            "l": 2,
+            "d": 0
+          },
+          "seasonMatches": [
+            {
+              "date": "Mon 22 Jun 2026",
+              "time": "19:25",
+              "court": "Pitch C",
+              "opposition": "Tagius Maximus",
+              "scoreFor": 19,
+              "scoreAgainst": 6,
+              "result": "W",
+              "label": null
+            },
+            {
+              "date": "Mon 29 Jun 2026",
+              "time": "20:10",
+              "court": "Pitch C",
+              "opposition": "All the Tags and Lasses",
+              "scoreFor": 12,
+              "scoreAgainst": 10,
+              "result": "W",
+              "label": null
+            },
+            {
+              "date": "Mon 06 Jul 2026",
+              "time": "19:25",
+              "court": "Pitch B",
+              "opposition": "Geordie Score",
+              "scoreFor": 5,
+              "scoreAgainst": 4,
+              "result": "W",
+              "label": null
+            },
+            {
+              "date": "Mon 13 Jul 2026",
+              "time": "19:25",
+              "court": "Pitch B",
+              "opposition": "Kicking and Screaming",
+              "scoreFor": 5,
+              "scoreAgainst": 14,
+              "result": "L",
+              "label": null
+            },
+            {
+              "date": "Mon 20 Jul 2026",
+              "time": "18:40",
+              "court": "Pitch A",
+              "opposition": "Unexpected Item in the Tagging Area! 🛒",
+              "scoreFor": 5,
+              "scoreAgainst": 8,
+              "result": "L",
+              "label": null
+            },
+            {
+              "date": "Mon 20 Jul 2026",
+              "time": "19:25",
+              "court": "Pitch A",
+              "opposition": "Novos Monday TTR Friendly",
+              "scoreFor": 5,
+              "scoreAgainst": 0,
+              "result": "W",
+              "label": null
+            },
+            {
+              "date": "Mon 27 Jul 2026",
+              "time": "19:25",
+              "court": "Pitch B",
+              "opposition": "Sausage Roll-Ball",
+              "scoreFor": 12,
+              "scoreAgainst": 5,
+              "result": "W",
+              "label": null
+            },
+            {
+              "date": "Mon 03 Aug 2026",
+              "time": "19:25",
+              "court": "Pitch B",
+              "opposition": "Gagging 4 a Tagging",
+              "scoreFor": 9,
+              "scoreAgainst": 5,
+              "result": "W",
+              "label": null
+            },
+            {
+              "date": "Mon 10 Aug 2026",
+              "time": "20:00",
+              "court": "Pitch C",
+              "opposition": "Taggington Bear 🐻",
+              "scoreFor": 16,
+              "scoreAgainst": 2,
+              "result": "W",
+              "label": null
+            },
+            {
+              "date": "Mon 17 Aug 2026",
+              "time": "19:07",
+              "court": "Pitch C",
+              "opposition": "Unexpected Item in the Tagging Area! 🛒",
+              "scoreFor": 7,
+              "scoreAgainst": 8,
+              "result": "L",
+              "label": "Final"
+            }
+          ],
+          "stats": {
+            "last3": {
+              "avgScored": 9,
+              "avgConceded": 7.67,
+              "avgPoints": 1.33,
+              "biggestWin": "16 - 4",
+              "biggestLoss": "4 - 14"
+            },
+            "season": {
+              "avgScored": 9.5,
+              "avgConceded": 6.2,
+              "avgPoints": 1.4,
+              "biggestWin": "16 - 2",
+              "biggestLoss": "5 - 14"
+            },
+            "allTime": {
+              "avgScored": 9,
+              "avgConceded": 7,
+              "avgPoints": 1.14,
+              "biggestWin": "16 - 2",
+              "biggestLoss": "8 - 19"
+            }
+          },
+          "previousSeasons": [
+            {
+              "label": "Newcastle - The Parks (Monday - Winter 2026/2027) - Winter 2026/27 - The Parks - Cup",
+              "leagueId": 1770,
+              "seasonId": 101,
+              "divisionId": 8865
+            },
+            {
+              "label": "Newcastle - The Parks (Monday - Autumn 2026) - Autumn 2026 - The Parks - Plate",
+              "leagueId": 1971,
+              "seasonId": 100,
+              "divisionId": 8732
+            },
+            {
+              "label": "Newcastle - Novocastrians RFC (Monday - Summer 2026) - Early Summer 2026 - Novos Monday Plate Division",
+              "leagueId": 2159,
+              "seasonId": 96,
+              "divisionId": 8328
+            }
+          ],
+          "pomAwards": [
+            {
+              "player": "Gary Bartlett",
+              "team": "Tagle Rock",
+              "awards": 3
+            },
+            {
+              "player": "Liz Anderson",
+              "team": "Tagle Rock",
+              "awards": 2
+            },
+            {
+              "player": "Tom Bridge",
+              "team": "Tagle Rock",
+              "awards": 1
+            }
+          ]
         },
         "13379": {
           "teamId": 13379,
